@@ -4,4 +4,4 @@ Welcome to the Back-End wiki!
 We will create a platform for users to learn and upload videos.
 With this in mind, the ERD was created.
 
-![image](https://user-images.githubusercontent.com/84330600/224273479-37acebcc-d6a1-4305-bfdf-5be29aab4ba9.png)
+![image](https://user-images.githubusercontent.com/84330600/224280671-b375f977-5e7d-4f9e-905a-56af42a16f35.png)
