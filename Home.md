@@ -1,6 +1,6 @@
 Welcome to the Back-End wiki!
 
-1. Our ERD Image(by draw.io)
+# 1. Our ERD Image(by draw.io)
 We will create a platform for users to learn and upload videos.
 With this in mind, the ERD was created.
 
