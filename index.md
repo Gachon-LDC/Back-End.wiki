@@ -6,6 +6,13 @@
 
 API Documentation For [LDC Project](https://github.com/Gachon-LDC)
 
+## Tested Envirorment
+
+| Name   | Version |
+| ------ | ------- |
+| Ubuntu | 20.02   |
+| python | 3.11    |
+
 ### varaibles
 
 -   {{url}} hostname to ldc server  
@@ -14,10 +21,10 @@ API Documentation For [LDC Project](https://github.com/Gachon-LDC)
 
 ## endpoints
 
--   [auth](./api/auth.md)
--   [comment](./api/comment.md)
--   [dance category](./api/dance_category.md)
--   [video](./api/video.md)
+-   [auth](./auth.md)
+-   [comment](./comment)
+-   [dance category](./dance_category)
+-   [video](./video)
 
 ## ERD
 
