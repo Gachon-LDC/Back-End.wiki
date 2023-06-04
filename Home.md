@@ -1,11 +1,33 @@
-Welcome to the Back-End wiki!
+# Project: LDC_API
 
-# LDC Back-End
+## API Document
 
-[Gachon LDC](https://github.com/Gachon-LDC) Project Back-End
+---
 
-## document
+API Documentation For [LDC Project](https://github.com/Gachon-LDC)
 
-[Document](./documents/index.md)
+## Tested Envirorment
 
+| Name   | Version |
+| ------ | ------- |
+| Ubuntu | 20.02   |
+| python | 3.11    |
 
+### varaibles
+
+-   {{url}} hostname to ldc server  
+    ex) ldc.com
+-   {{varaible}} object id
+
+## endpoints
+
+-   [auth](./auth)
+-   [comment](./comment)
+-   [dance category](./dance_category)
+-   [video](./video)
+
+## ERD
+
+---
+
+![erd](./erd.png)
