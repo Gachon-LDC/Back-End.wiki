@@ -1,8 +1,11 @@
--   ## [Home](https://github.com/Gachon-LDC/.github/wiki)
--   ## [Dev Plan](https://github.com/Gachon-LDC/.github/wiki/plan)
--   ## FrontEnd
-    -   [FrontEnd Doc](https://github.com/Gachon-LDC/front_end/wiki)
-    -   [FrontEnd Repository](https://github.com/Gachon-LDC/front_end)
+## [Home](https://github.com/Gachon-LDC/.github/wiki)
+
+## [Dev Plan](https://github.com/Gachon-LDC/.github/wiki/plan)
+
+## FrontEnd
+
+-   [FrontEnd Doc](https://github.com/Gachon-LDC/front_end/wiki)
+-   [FrontEnd Repository](https://github.com/Gachon-LDC/front_end)
 
 ## BackEnd
 
