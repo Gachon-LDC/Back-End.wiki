@@ -11,7 +11,7 @@
         <ul>
         <li><a href= "https://github.com/Gachon-LDC/Back-End/wiki/auth">Auth</a></li>
         <li><a href= "https://github.com/Gachon-LDC/Back-End/wiki/comment">Comment</a></li>
-        <li><a href= "https://github.com/Gachon-LDC/Back-End/wiki/dance_category">dance category</a></ li>
+        <li><a href= "https://github.com/Gachon-LDC/Back-End/wiki/dance_category">dance category</a></li>
         <li><a href= "https://github.com/Gachon-LDC/Back-End/wiki/video">Video</a></li>
         </ul>
         </details>
